@@ -1,0 +1,26 @@
+[
+  {
+    "suspect_id": "S01",
+    "confirmed_by": "касирка Олійник"
+  },
+  {
+    "suspect_id": "S03",
+    "confirmed_by": "вахтер Петренко"
+  },
+  {
+    "suspect_id": "S04",
+    "confirmed_by": "студентка Гнатюк"
+  },
+  {
+    "suspect_id": "S06",
+    "confirmed_by": "турист Новак"
+  },
+  {
+    "suspect_id": "S09",
+    "confirmed_by": "турист Новак"
+  },
+  {
+    "suspect_id": "S10",
+    "confirmed_by": "водій Юрченко"
+  }
+]

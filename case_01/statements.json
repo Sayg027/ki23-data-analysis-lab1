@@ -1,0 +1,50 @@
+[
+  {
+    "witness": "касирка Олійник",
+    "saw_suspect_id": "S01",
+    "room": "Зброярня",
+    "hour": 12
+  },
+  {
+    "witness": "волонтер Сидір",
+    "saw_suspect_id": "S02",
+    "room": "Дзеркальна",
+    "hour": 9
+  },
+  {
+    "witness": "волонтер Сидір",
+    "saw_suspect_id": "S03",
+    "room": "Бароко",
+    "hour": 19
+  },
+  {
+    "witness": "водій Юрченко",
+    "saw_suspect_id": "S05",
+    "room": "Гобеленова",
+    "hour": 19
+  },
+  {
+    "witness": "волонтер Сидір",
+    "saw_suspect_id": "S07",
+    "room": "Бароко",
+    "hour": 11
+  },
+  {
+    "witness": "касирка Олійник",
+    "saw_suspect_id": "X01",
+    "room": "Зброярня",
+    "hour": 17
+  },
+  {
+    "witness": "волонтер Сидір",
+    "saw_suspect_id": "X02",
+    "room": "Гобеленова",
+    "hour": 15
+  },
+  {
+    "witness": "студентка Гнатюк",
+    "saw_suspect_id": "X03",
+    "room": "Жовта",
+    "hour": 17
+  }
+]
